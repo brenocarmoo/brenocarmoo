@@ -1,15 +1,21 @@
 ## Hi, I'm Breno Carmo 👋
 
-**Head of Tech at [Turbo Partners](https://turbopartners.com.br)**, a Brazilian digital agency focused on Shopify ecommerce. Based in Salvador, Bahia.
+**CTO at [Turbo Partners](https://turbopartners.com.br) and The Creator Academy.** Based in Salvador, Bahia.
 
-I started as a front-end and Shopify theme developer and today I lead the tech team: developers, designers and CRO working together on stores that load fast and convert.
+I'm a software engineer who came up through Shopify development. Before leading tech teams I spent years building stores, apps and integrations by hand, and that background still shapes how I make technical decisions today.
 
-### What I work with
+### Background
 
-- **Shopify**: themes, Liquid, sections, cart and checkout flows, app integrations
-- **Front-end**: JavaScript, TypeScript, Vue, HTML, CSS
-- **Ecommerce**: conversion rate optimization, performance, tracking
-- **Team**: processes, code standards and AI-assisted development workflows
+- **Shopify developer**: themes, Liquid, sections, cart and checkout flows
+- **Shopify apps**: built custom apps to extend stores beyond what themes can do
+- **Integrations**: connected stores to ERPs and payment gateways
+- **Software engineering**: JavaScript, TypeScript, Vue, Node.js, HTML, CSS
+
+### What I do now
+
+- Lead technology at Turbo Partners, a Brazilian digital agency focused on Shopify ecommerce, and at The Creator Academy
+- Define architecture, processes and code standards for the tech teams
+- Bring AI-assisted development into the day-to-day workflow
 
 ### Get in touch
 
