@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330">
+  <title>Breno Carmo — CTO &amp; Software Engineer, Vitória, Brazil</title>
+  <defs>
+    <radialGradient id="sky" cx="78%" cy="80%" r="68%">
+      <stop stop-color="#ffb66e"/><stop offset=".22" stop-color="#e27078"/>
+      <stop offset=".52" stop-color="#514471"/><stop offset="1" stop-color="#101831"/>
+    </radialGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#397897"/><stop offset="1" stop-color="#11223e"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#0b152c"/><stop offset=".37" stop-color="#0b152c" stop-opacity=".9"/>
+      <stop offset=".67" stop-color="#0b152c" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="330" rx="22"/></clipPath>
+    <path id="star" d="M0 -6 1 -1 6 0 1 1 0 6 -1 1 -6 0 -1 -1Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="330" fill="url(#sky)"/>
+    <g fill="#ffefcb">
+      <use href="#star" x="590" y="86"/><use href="#star" x="1074" y="48"/>
+      <use href="#star" x="773" y="41"/>
+      <path d="M462 45h2v2h-2zM683 60h3v3h-3zM727 112h2v2h-2zM984 56h2v2h-2zM1034 100h3v3h-3zM1160 78h2v2h-2z"/>
+      <circle cx="935" cy="167" r="76" fill="#ffda8a"/>
+    </g>
+    <path fill="none" stroke="#ffd0ab" stroke-width="3" opacity=".65" d="M765 147h141m-110 10h61m112 -26h118m-69 -9h43"/>
+    <path fill="#76507a" d="M450 262L718 180Q766 147 808 186T928 215L1020 178Q1060 156 1092 172L1200 103V270Z"/>
+    <path fill="#303960" d="M460 263L609 176Q660 132 708 181T786 220L919 258L1018 216Q1055 208 1082 176Q1120 126 1146 146L1200 168V270Z"/>
+    <path fill="#152642" d="M0 260V125H465Q520 112 585 172T685 216L823 262M973 266L1093 212Q1135 162 1200 173V266Z"/>
+    <rect y="260" width="1200" height="70" fill="url(#sea)"/>
+    <g fill="none" stroke="#0c1934">
+      <path stroke-width="8" d="M560 243C740 243 766 192 861 192H952C1040 192 1105 243 1200 243"/>
+      <path stroke-width="6" d="M698 226v35m53 -52v52m53 -65v65m209 -61v61m54 -45v45m54 -27v27"/>
+      <path stroke-width="11" d="M852 193v69m108 -69v69"/>
+      <path stroke-width="2" d="M742 210v-15h6m52 2v-15h6m46 10v-15h6m48 15v-15h6m48 15v-15h6m47 24v-15h6m48 30v-15h6"/>
+    </g>
+    <path stroke="#ffde94" stroke-width="3" d="M746 195h3m55 -13h3m49 -5h3m49 0h3m51 0h3m50 9h3m51 15h3"/>
+    <path stroke="#ffb585" stroke-width="3" d="M868 264h123m-96 6h64m6 0h26m-104 7h48m8 0h26m-62 8h51m-36 8h46m-66 9h32m5 9h16"/>
+    <path stroke="#68bfcb" stroke-width="2" d="M690 271h99m-45 16h58m17 -8h40m-87 24h97m-178 10h39m265 -24h105m-39 -16h96m-143 34h41m21 12h93"/>
+    <path fill="#0b152c" d="M0 250H595L730 293L793 306L851 330H0M1200 272L1126 302L1088 307L1050 330H1200"/>
+    <rect width="1200" height="330" fill="url(#shade)"/>
+    <g font-family="Arial, sans-serif" fill="#faf6ed">
+      <text x="60" y="84" fill="#79e5d6" font-family="monospace" font-size="24" letter-spacing="3">@brenocarmoo</text>
+      <text x="55" y="173" font-size="82" font-weight="bold" letter-spacing="-4">Breno Carmo</text>
+      <text x="60" y="222" font-size="30">CTO &amp; Software Engineer</text>
+      <text x="60" y="276" font-family="monospace" font-size="24" letter-spacing="2" fill="#ffb585">VITÓRIA, ES · BRAZIL</text>
+    </g>
+  </g>
+</svg>
