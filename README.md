@@ -2,21 +2,19 @@
 
 ## Hi, I'm Breno 👋
 
-I'm the CTO at **[Turbo Partners](https://turbopartners.com.br)** and **The Creator Academy**. I work with our engineering teams on architecture, code standards and how we use AI in everyday development.
+I'm a technology leader with a background in hands-on Shopify development. After several years building Shopify stores, apps and integrations, I moved into tech leadership and, over the past year, took on broader strategic and management responsibilities as Head of Technology and CTO.
 
-I got my start building Shopify stores. Years of working on everything from Liquid templates to payment integrations still shape how I make technical decisions today.
+At **[Turbo Partners](https://turbopartners.com.br)**, I lead technology strategy and engineering. I also built the platform behind **[The Creator Academy](https://thecreatoracademy.com.br)**, a SaaS that connects brands with content creators, taking the system from idea to a complete product.
 
-### What I've built
+### From Shopify development to technology leadership
 
-| Area | Work |
-| --- | --- |
-| **Storefronts** | Shopify themes, reusable Liquid sections, cart and checkout flows |
-| **Apps** | Custom Shopify apps for features that went beyond the theme |
-| **Integrations** | Connections between stores, ERP systems and payment gateways |
+My career started in the details: Shopify themes and Liquid, custom apps, checkout flows, and integrations with ERPs and payment gateways. That engineering experience continues to inform how I set technical direction, make product and architecture decisions, and help teams deliver.
 
-### My stack
+### What I work with
 
-`JavaScript` `TypeScript` `Vue` `Node.js` `HTML` `CSS` `Liquid` `Shopify`
+**Leadership & strategy** · Technology direction · Architecture · Engineering teams · AI-assisted development
+
+**Product & engineering** · SaaS platforms · Shopify · JavaScript · TypeScript · Vue · Node.js · Liquid
 
 ### Get in touch
 
