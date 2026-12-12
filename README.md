@@ -2,9 +2,9 @@
 
 ## Hi, I'm Breno 👋
 
-I'm a technology leader with a background in hands-on Shopify development. After several years building Shopify stores, apps and integrations, I moved into tech leadership and, over the past year, took on broader strategic and management responsibilities as Head of Technology and CTO.
+I'm a technology leader who still builds software hands-on. After several years as a Shopify developer and tech lead, I moved into broader strategic and management responsibilities as Head of Technology and CTO.
 
-At **[Turbo Partners](https://turbopartners.com.br)**, I lead technology strategy and engineering. I also built the platform behind **[The Creator Academy](https://thecreatoracademy.com.br)**, a SaaS that connects brands with content creators, taking the system from idea to a complete product.
+At **[Turbo Partners](https://turbopartners.com.br)**, I lead technology strategy and engineering. At **[The Creator Academy](https://thecreatoracademy.com.br)**, I shape product and technology strategy while building the platform myself, from frontend to backend and infrastructure. It's a SaaS that connects brands with content creators.
 
 ### From Shopify development to technology leadership
 
@@ -14,7 +14,7 @@ My career started in the details: Shopify themes and Liquid, custom apps, checko
 
 **Leadership & strategy** · Technology direction · Architecture · Engineering teams · AI-assisted development
 
-**Product & engineering** · SaaS platforms · Shopify · JavaScript · TypeScript · Vue · Node.js · Liquid
+**Product & engineering** · SaaS development · JavaScript · TypeScript · Vue · Node.js · Supabase · Cloudflare · GCP (migration) · Shopify · Liquid
 
 ### Get in touch
 
