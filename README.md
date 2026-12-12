@@ -13,7 +13,7 @@ I'm a software engineer who came up through Shopify development. Before leading 
 
 ### What I do now
 
-- Lead technology at Turbo Partners, a Brazilian digital agency focused on Shopify ecommerce, and at The Creator Academy
+- Lead technology at Turbo Partners, a Brazilian digital agency offering UGC, performance marketing, CRM and ecommerce services, and at The Creator Academy
 - Define architecture, processes and code standards for the tech teams
 - Bring AI-assisted development into the day-to-day workflow
 
