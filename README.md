@@ -1,6 +1,6 @@
 ## Hi, I'm Breno Carmo 👋
 
-**CTO at [Turbo Partners](https://turbopartners.com.br) and The Creator Academy.** Based in Salvador, Bahia.
+**CTO at [Turbo Partners](https://turbopartners.com.br) and The Creator Academy.** Based in Vitória, Espírito Santo, Brazil.
 
 I'm a software engineer who came up through Shopify development. Before leading tech teams I spent years building stores, apps and integrations by hand, and that background still shapes how I make technical decisions today.
 
