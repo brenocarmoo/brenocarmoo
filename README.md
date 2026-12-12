@@ -18,4 +18,4 @@ My career started in the details: Shopify themes and Liquid, custom apps, checko
 
 ### Get in touch
 
-[**LinkedIn ↗**](https://www.linkedin.com/in/breno-carmo-298b03100) ・ [**Instagram ↗**](https://www.instagram.com/brenocarmoo/) ・ [**X ↗**](https://x.com/breno_carmoo)
+[**LinkedIn ↗**](https://www.linkedin.com/in/brenocarmoo/) ・ [**Instagram ↗**](https://www.instagram.com/brenocarmoo/) ・ [**X ↗**](https://x.com/breno_carmoo)
